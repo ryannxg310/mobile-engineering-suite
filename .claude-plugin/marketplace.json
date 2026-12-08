@@ -1,0 +1,13 @@
+{
+    "name": "spiral-mobile-marketplace",
+    "owner": {
+        "name": "Spiral Personal"
+    },
+    "plugins": [
+        {
+            "name": "mobile-engineering-suite",
+            "source": "./",
+            "description": "Personal AI Engineering Suite for React Native, iOS, Android, .NET and SQL Server"
+        }
+    ]
+}
