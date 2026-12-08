@@ -159,6 +159,8 @@ Do not claim tests passed unless they were actually executed.
 7. Review the final diff.
 8. Report changed files, validation results and remaining risks.
 
+Apply the team rules in `../../references/engineering-standards.md` (task scope, A–E output, Definition of Done) together with the project's `CLAUDE.md`.
+
 ## Restrictions
 
 - Do not upgrade React Native or major dependencies without explicit scope.
