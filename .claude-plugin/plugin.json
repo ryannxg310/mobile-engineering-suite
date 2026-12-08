@@ -1,0 +1,17 @@
+{
+  "name": "mobile-engineering-suite",
+  "version": "0.1.0",
+  "description": "Personal AI Engineering Suite for React Native, iOS, Android, .NET and SQL Server.",
+  "author": {
+    "name": "Spiral Personal"
+  },
+  "license": "MIT",
+  "keywords": [
+    "react-native",
+    "ios",
+    "android",
+    "dotnet",
+    "sql-server",
+    "mobile-engineering"
+  ]
+}
